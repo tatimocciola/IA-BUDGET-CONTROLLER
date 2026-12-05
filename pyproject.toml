@@ -1,0 +1,9 @@
+[project]
+name = "ai-budget-controller"
+version = "0.1.0"
+description = "Conciliación entre el seguimiento presupuestario interno y el reporte de Finanzas mediante reglas determinísticas."
+requires-python = ">=3.12"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
